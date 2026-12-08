@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>彩建コーポレーション（非公式のデザイン提案）</title>
+<meta name="description" content="所沢市の夢ハウスBP 彩建コーポレーションの公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。会社とは関係ありません。">
+<meta name="theme-color" content="#f3eee5">
+<link rel="preload" as="image" href="img/c1.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=M+PLUS+1p:wght@400;500;700&family=Zen+Old+Mincho:wght@500;700&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --ln:#f3eee5;--ln2:#e9e1d3;--wd:#b77a45;--wdD:#8a5428;--ch:#2a2825;--mut:#6f675d;--line:#d8cdbb;--ol:#56603f;
+  --f-hd:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-tx:"M PLUS 1p","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-la:"Cormorant Garamond","Garamond","Times New Roman",serif;
+  --hd:74px;--pad:max(20px,5vw);--max:1200px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--ln);color:var(--ch);font-family:var(--f-tx);font-size:16px;line-height:2;letter-spacing:.05em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--wd);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.sec{padding-block:clamp(90px,12vw,170px)}
+.w{display:inline-block;white-space:nowrap}
+.lab{display:flex;align-items:baseline;gap:1rem;margin:0 0 1.2rem;font-family:var(--f-la);font-style:italic;font-weight:500;font-size:1.25rem;color:var(--wdD);letter-spacing:.04em}
+.lab span{font-family:var(--f-tx);font-style:normal;font-size:.72rem;letter-spacing:.2em;color:var(--mut)}
+.h2{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.65rem,3.3vw,2.45rem);line-height:1.65;letter-spacing:.1em;margin:0;text-wrap:balance}
+.h2 .ch{display:inline-block}
+.lead{color:var(--mut);margin:1.3rem 0 0;max-width:36em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.8em;min-height:58px;padding:0 1.9em;border:1px solid var(--ch);color:var(--ch);text-decoration:none;letter-spacing:.1em;font-size:.92rem;font-weight:500;position:relative;overflow:hidden;z-index:0;transition:color .4s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--ch);transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+@media (hover:hover){.btn:hover{color:var(--ln)}.btn:hover::before{transform:none;transform-origin:left}}
+.btn.f{background:var(--wdD);border-color:var(--wdD);color:#fff}
+.btn.f::before{background:var(--ch)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* wood grain, drawn in CSS */
+.grain{background-color:var(--wd);background-image:repeating-linear-gradient(92deg,rgba(255,255,255,.05) 0 2px,transparent 2px 9px),repeating-radial-gradient(ellipse 140% 18% at 30% 50%,rgba(0,0,0,.07) 0 2px,transparent 2px 14px)}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .35s,box-shadow .35s}
+.hd.sc{background:rgba(243,238,229,.95);box-shadow:0 1px 0 var(--line)}
+.hd-in{height:var(--hd);display:flex;align-items:center;gap:1.8rem;max-width:1440px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.logo{text-decoration:none;margin-right:auto;line-height:1.2}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--mut)}
+.logo b{font-family:var(--f-hd);font-weight:700;font-size:1.3rem;letter-spacing:.12em}
+.hd-l{display:flex;gap:1.6rem;font-size:.86rem}
+.hd-l a{text-decoration:none;color:var(--mut);transition:color .3s}
+@media (hover:hover){.hd-l a:hover{color:var(--ch)}}
+.htel{text-decoration:none;text-align:right;line-height:1.2;white-space:nowrap}
+.htel b{display:block;font-family:var(--f-la);font-weight:600;font-size:1.35rem;letter-spacing:.04em}
+.htel small{font-size:.66rem;color:var(--mut);letter-spacing:.08em}
+.burger{width:48px;height:48px;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.burger i{display:block;width:26px;height:1.5px;background:var(--ch)}
+@media (max-width:1100px){.hd-l{display:none}}
+@media (max-width:560px){.htel{display:none}}
+
+/* menu: wood panel slides down */
+.np{position:fixed;inset:0;z-index:80;visibility:hidden;transition:visibility 0s .7s}
+.np.open{visibility:visible;transition:none}
+.np-bg{position:absolute;inset:0;transform:translateY(-100%);transition:transform .7s cubic-bezier(.7,0,.2,1)}
+.np.open .np-bg{transform:none}
+.np-in{position:relative;height:100%;overflow-y:auto;color:#fff;display:flex;flex-direction:column;opacity:0;transition:opacity .3s;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.np.open .np-in{opacity:1;transition:opacity .5s .35s}
+.np-top{height:var(--hd);flex:none;display:flex;align-items:center;justify-content:space-between;max-width:1440px;width:100%;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.np-top b{font-family:var(--f-hd);font-size:1.3rem;letter-spacing:.12em}
+.np-x{width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:11px;top:23px;width:26px;height:1.5px;background:#fff;transform:rotate(45deg)}
+.np-x::after{transform:rotate(-45deg)}
+.np .wrap{flex:1;display:grid;grid-template-columns:1.2fr 1fr;gap:28px 80px;align-content:center;width:100%;padding-block:16px 48px}
+.np ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.np li a{display:flex;align-items:baseline;gap:1.2rem;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.25);text-decoration:none;font-family:var(--f-hd);font-size:clamp(1.15rem,2.2vw,1.5rem);letter-spacing:.12em}
+.np li a::before{counter-increment:n;content:counter(n,decimal-leading-zero);font-family:var(--f-la);font-style:italic;font-size:1rem;color:#f5dcc2}
+.np-info p{margin:0 0 .3rem;font-size:.9rem}
+.np-info a{display:block;font-family:var(--f-la);font-weight:600;font-size:2.2rem;text-decoration:none;line-height:1.3}
+@media (max-width:760px){.np .wrap{grid-template-columns:1fr;align-content:start}}
+
+/* hero: text on linen, photos wipe sideways one after another */
+.hero{padding-top:var(--hd);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);min-height:min(100svh,940px)}
+.hero-t{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,5vw,80px) clamp(24px,4vw,64px) clamp(40px,5vw,80px) max(var(--pad),env(safe-area-inset-left))}
+.hero-t .k{font-family:var(--f-la);font-style:italic;font-size:1.2rem;color:var(--wdD);margin:0 0 1rem}
+.h1{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.6;letter-spacing:.12em;margin:0}
+.h1 .ch{display:inline-block}
+.hero-t p.s{margin:1.4rem 0 0;color:var(--mut);max-width:27em;font-size:.95rem}
+.yrs{display:flex;align-items:flex-end;gap:1rem;margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.yrs b{font-family:var(--f-la);font-weight:600;font-size:clamp(4rem,7vw,6rem);line-height:.8;color:var(--wdD)}
+.yrs span{font-size:.86rem;line-height:1.7;padding-bottom:.2rem}
+.hv{position:relative;overflow:hidden;background:var(--ln2)}
+.hv figure{position:absolute;inset:0;margin:0;clip-path:inset(0 0 0 100%)}
+.hv figure.on{clip-path:inset(0)}
+.hv img{width:100%;height:100%;object-fit:cover}
+.hv figcaption{position:absolute;left:0;bottom:0;background:var(--ln);padding:.9rem 1.4rem .9rem 1.2rem;font-size:.82rem;max-width:min(420px,88%);line-height:1.7}
+.hv figcaption b{display:block;font-family:var(--f-hd);font-weight:500;font-size:.98rem;letter-spacing:.08em}
+.hv-n{position:absolute;right:max(16px,env(safe-area-inset-right));top:20px;display:flex;gap:6px}
+.hv-n i{width:28px;height:2px;background:rgba(255,255,255,.5);position:relative;overflow:hidden}
+.hv-n i b{position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hv{order:-1;aspect-ratio:4/3;margin-top:0}.hero-t{padding-top:36px}}
+
+/* intro: three commitments */
+.cm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(44px,6vw,80px);border-top:1px solid var(--ch)}
+.cm > div{padding:2rem clamp(16px,2.4vw,36px) 0;border-right:1px solid var(--line)}
+.cm > div:first-child{padding-left:0}
+.cm > div:last-child{border-right:0}
+.cm .n{font-family:var(--f-la);font-style:italic;font-size:1.05rem;color:var(--wdD)}
+.cm h3{font-family:var(--f-hd);font-weight:500;font-size:1.18rem;letter-spacing:.1em;margin:.3rem 0 .7rem;line-height:1.6}
+.cm p{margin:0;font-size:.9rem;color:#4f4a43}
+@media (max-width:860px){.cm{grid-template-columns:1fr}.cm > div{padding:1.6rem 0;border-right:0;border-bottom:1px solid var(--line)}}
+
+/* floor chooser */
+.fl{background:var(--ch);color:#efe8dc}
+.fl .lab{color:#e3b88d}.fl .lab span{color:#a69c8f}
+.fl .lead{color:#b9b0a3}
+.fl-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(36px,5vw,64px);align-items:center}
+.sw{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.2)}
+.sw li{border-bottom:1px solid rgba(255,255,255,.2)}
+.sw button{width:100%;display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:1.2rem;padding:1rem 0;border:0;background:none;cursor:pointer;text-align:left;min-height:72px}
+.sw i{width:52px;height:36px;border-radius:2px;background:var(--c);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 1px,transparent 1px 7px)}
+.sw b{font-family:var(--f-hd);font-weight:500;font-size:1.15rem;letter-spacing:.12em;display:block;line-height:1.5}
+.sw small{font-size:.78rem;color:#a69c8f}
+.sw .p{font-family:var(--f-la);font-weight:600;font-size:1.35rem;white-space:nowrap}
+.sw button[aria-pressed="true"]{color:#fff}
+.sw button[aria-pressed="true"] b::after{content:"";display:inline-block;width:.45em;height:.45em;border-radius:50%;background:#e3b88d;margin-left:.6em;vertical-align:middle}
+.sw button[aria-pressed="false"]{color:#a69c8f}
+.room{position:relative}
+.room svg{width:100%;height:auto;display:block}
+.room .bd{background:#3a3733;padding:clamp(18px,3vw,32px)}
+.room .pr{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-top:1.2rem;flex-wrap:wrap}
+.room .pr p{margin:0;font-size:.84rem;color:#b9b0a3;line-height:1.8}
+.room .pr strong{display:block;font-family:var(--f-hd);font-weight:500;font-size:1.25rem;color:#fff;letter-spacing:.1em}
+.room .pr .yen{font-family:var(--f-la);font-weight:600;font-size:clamp(2.4rem,4.4vw,3.2rem);line-height:1;color:#fff}
+.room .pr .yen small{font-family:var(--f-tx);font-size:.8rem;margin-left:.3rem;color:#b9b0a3}
+.fl-n{margin:1rem 0 0;font-size:.8rem;color:#a69c8f}
+@media (max-width:900px){.fl-g{grid-template-columns:1fr}}
+
+/* cases */
+.cs{display:grid;gap:clamp(60px,9vw,130px);margin-top:clamp(44px,6vw,80px)}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(28px,5vw,72px);align-items:end}
+.case:nth-child(even){grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr)}
+.case:nth-child(even) .ph{order:2}
+.case .ph{overflow:hidden}
+.case img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.case .no{font-family:var(--f-la);font-style:italic;font-size:3.4rem;line-height:1;color:var(--wd)}
+.case .pl{display:inline-block;font-size:.78rem;letter-spacing:.14em;border:1px solid var(--ch);padding:.1em .8em;margin:.8rem 0 .2rem}
+.case h3{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.2rem,2vw,1.5rem);letter-spacing:.08em;line-height:1.6;margin:.4rem 0 .8rem}
+.case ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.case li{font-size:.88rem;color:#4f4a43;padding:.55rem 0;border-bottom:1px solid var(--line);line-height:1.8}
+@media (max-width:860px){.case,.case:nth-child(even){grid-template-columns:1fr}.case:nth-child(even) .ph{order:0}}
+
+/* menu */
+.mn{background:var(--ln2)}
+.mn-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,3vw,44px);margin-top:clamp(36px,5vw,60px)}
+.mn-g h3{font-family:var(--f-hd);font-weight:500;font-size:1.1rem;letter-spacing:.12em;margin:0;padding:0 0 .7rem;border-bottom:1px solid var(--ch)}
+.mn-g ul{list-style:none;margin:0 0 2rem;padding:0}
+.mn-g li{padding:.62rem 0;border-bottom:1px solid var(--line);font-size:.92rem;line-height:1.6}
+.mn-g li small{display:block;font-size:.76rem;color:var(--mut);margin-top:.1rem}
+.mn-ph{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;margin-top:clamp(20px,3vw,40px)}
+.mn-ph img{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover}
+@media (max-width:960px){.mn-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.mn-g{grid-template-columns:1fr}.mn-ph{grid-template-columns:1fr 1fr}.mn-ph img:first-child{grid-column:1/-1}}
+
+/* subsidy + year checker */
+.sb-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.sb-l{list-style:none;margin:0;padding:0;border-top:1px solid var(--ch)}
+.sb-l li{padding:1.2rem 0;border-bottom:1px solid var(--line)}
+.sb-l b{display:block;font-family:var(--f-hd);font-weight:500;font-size:1.12rem;letter-spacing:.08em}
+.sb-l span{font-size:.88rem;color:var(--mut)}
+.sb-t{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:1.4rem 0 0;padding:0;list-style:none;font-size:.9rem}
+.sb-t li::before{content:"";display:inline-block;width:7px;height:7px;background:var(--wd);margin-right:.5rem;vertical-align:middle}
+.yc{border:1px solid var(--ch);padding:clamp(22px,3vw,36px);background:#fbf8f2}
+.yc h3{font-family:var(--f-hd);font-weight:500;font-size:1.2rem;letter-spacing:.1em;margin:0 0 .4rem}
+.yc p.d{margin:0 0 1.2rem;font-size:.86rem;color:var(--mut)}
+.yc-in{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem}
+.yc select{min-height:52px;border:1px solid var(--ch);background:#fff;padding:0 2.2rem 0 1rem;font-size:1rem;border-radius:0;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ch) 50%),linear-gradient(-45deg,transparent 50%,var(--ch) 50%);background-size:6px 6px;background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-repeat:no-repeat}
+.yc-r{list-style:none;margin:1.4rem 0 0;padding:0;border-top:1px solid var(--line)}
+.yc-r li{display:grid;grid-template-columns:2.2rem minmax(0,1fr);gap:.6rem;padding:.9rem 0;border-bottom:1px solid var(--line);font-size:.9rem;line-height:1.8}
+.yc-r li i{width:1.6rem;height:1.6rem;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:.8rem;color:var(--mut);margin-top:.1rem}
+.yc-r li.ok i{background:var(--ol);border-color:var(--ol);color:#fff}
+.yc-r li.ok b{color:var(--ol)}
+.yc-r b{display:block;font-weight:700}
+.yc .note{font-size:.78rem;color:var(--mut);margin:1rem 0 0;line-height:1.8}
+@media (max-width:900px){.sb-g{grid-template-columns:1fr}}
+
+/* showroom */
+.sr{color:#fff;position:relative;overflow:hidden}
+.sr .lab{color:#fff3e3}.sr .lab span{color:#f5dcc2}
+.sr .lead{color:#fbe8d4}
+.sr-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.sr-ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sr-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sr-ph img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.ex{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.4)}
+.ex li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:.9rem;line-height:1.85}
+.ex b{font-family:var(--f-hd);font-weight:500;letter-spacing:.06em}
+.sr-h{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:1.6rem;font-size:.92rem}
+.sr-h b{font-family:var(--f-la);font-weight:600;font-size:1.3rem}
+.sr .btn{border-color:#fff;color:#fff;margin-top:1.6rem}
+.sr .btn::before{background:#fff}
+@media (hover:hover){.sr .btn:hover{color:var(--wdD)}}
+@media (max-width:900px){.sr-g{grid-template-columns:1fr}}
+
+/* company */
+.co-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.info{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);border-top:1px solid var(--ch)}
+.info dt,.info dd{margin:0;padding:.85rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.info dt{color:var(--wdD);font-weight:500}
+.info dd small{display:block;font-size:.8rem;color:var(--mut);line-height:1.7}
+.tels{display:grid;gap:4px;margin:1.8rem 0 0}
+.tels a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;text-decoration:none;border-bottom:1px solid var(--line);padding:.4rem 0}
+.tels span{font-size:.82rem;color:var(--mut)}
+.tels b{font-family:var(--f-la);font-weight:600;font-size:clamp(1.9rem,3.6vw,2.5rem);letter-spacing:.03em;line-height:1.2}
+.open{display:inline-flex;align-items:center;gap:.6rem;font-size:.9rem;margin-top:1rem}
+.open i{width:9px;height:9px;border-radius:50%;background:var(--ol);box-shadow:0 0 0 4px rgba(86,96,63,.2)}
+.open.off i{background:var(--wd);box-shadow:0 0 0 4px rgba(183,122,69,.2)}
+.gmap{aspect-ratio:4/3;background:var(--ln2)}
+.gmap iframe{width:100%;height:100%;border:0;display:block;filter:sepia(.15) saturate(.8)}
+.co-acc{margin-top:1.2rem;font-size:.88rem;color:#4f4a43}
+.co-acc p{margin:0 0 .5rem}
+.co-acc b{color:var(--ch)}
+@media (max-width:900px){.co-g{grid-template-columns:1fr}}
+
+.ft{background:var(--ch);color:#bdb4a7;padding-block:56px calc(36px + env(safe-area-inset-bottom,0px));font-size:.86rem}
+.ft-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
+.ft b{font-family:var(--f-hd);font-weight:500;font-size:1.3rem;color:#fff;letter-spacing:.12em}
+.ft p{margin:.3rem 0 0}
+.ft .dis{flex-basis:100%;margin:1.2rem 0 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.78rem;line-height:1.9;color:#9a9186}
+
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+@media (max-width:380px){.h2{font-size:1.42rem;letter-spacing:.05em}.h1{font-size:1.72rem;letter-spacing:.06em}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="彩建コーポレーション トップへ"><small>夢ハウスBP</small><b>彩建コーポレーション</b></a>
+    <nav class="hd-l" aria-label="ページ内"><a href="#floor">無垢の床</a><a href="#cases">リノベ事例</a><a href="#menu">リフォーム</a><a href="#subsidy">補助金</a><a href="#showroom">ショールーム</a><a href="#company">会社案内</a></nav>
+    <a class="htel" href="tel:0429298400"><b>04-2929-8400</b><small>水曜定休・日祝も営業</small></a>
+    <button class="burger" id="burger" aria-label="メニュー" aria-controls="np" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー">
+  <div class="np-bg grain"></div>
+  <div class="np-in">
+    <div class="np-top"><b>彩建コーポレーション</b><button class="np-x" id="npX" aria-label="閉じる"></button></div>
+    <div class="wrap">
+      <ol>
+        <li><a href="#about">天然木のリフォーム</a></li>
+        <li><a href="#floor">無垢の床を選ぶ</a></li>
+        <li><a href="#cases">リノベーション事例</a></li>
+        <li><a href="#menu">リフォームメニュー</a></li>
+        <li><a href="#subsidy">2026年の補助金</a></li>
+        <li><a href="#showroom">所沢ショールーム</a></li>
+        <li><a href="#company">会社案内・アクセス</a></li>
+      </ol>
+      <div class="np-info">
+        <p>電話受付 9:00〜19:00（水曜定休）</p>
+        <a href="tel:0429298400">04-2929-8400</a>
+        <p>フリーダイヤル</p>
+        <a href="tel:0120504319">0120-504-319</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-t">
+    <p class="k">Natural wood renovation</p>
+    <h1 class="h1" id="h1" data-split><span class="w">無垢の木で、</span><br><span class="w">家族が心地よく</span><br><span class="w">暮らせる住まいへ。</span></h1>
+    <p class="s">天然木の内装リフォームから、水まわりの交換、外装・外構、全面リノベーションまで。建築士が設計から施工まで、一貫して行います。</p>
+    <div class="yrs"><b id="yrsN">26</b><span>年以上<br>所沢市でリフォームを手がけてきました</span></div>
+  </div>
+  <div class="hv" id="hv" aria-label="リノベーション事例の写真">
+    <figure class="on"><img src="img/c1.webp" width="1195" height="896" alt="赤松の床とボルダリングの壁があるリビング" fetchpriority="high"><figcaption><b>ボルダリングのある家</b>所沢市上安松</figcaption></figure>
+    <figure><img src="img/c2.webp" width="1195" height="896" alt="間仕切りを取り払った広いリビングダイニング" loading="lazy"><figcaption><b>鉄骨住宅の間仕切り変更</b>所沢市若狭</figcaption></figure>
+    <figure><img src="img/c3.webp" width="1195" height="896" alt="太鼓梁を見せた古民家調のリビング" loading="lazy"><figcaption><b>古民家調の家</b>所沢市和ケ原</figcaption></figure>
+    <figure><img src="img/c4.webp" width="1195" height="793" alt="赤松の無垢材と珪藻土クロスのキッチンとダイニング" loading="lazy"><figcaption><b>天然木の家</b>所沢市東住吉</figcaption></figure>
+    <figure><img src="img/c5.webp" width="1195" height="793" alt="造作の棚に囲まれた2階のリビング" loading="lazy"><figcaption><b>2階リビングに移動した家</b>所沢市青葉台</figcaption></figure>
+    <div class="hv-n" id="hvN" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+  </div>
+</section>
+
+<section class="sec" id="about" aria-labelledby="abH">
+  <div class="wrap">
+    <p class="lab">about <span>私たちのこだわり</span></p>
+    <h2 class="h2" id="abH" data-split><span class="w">居心地のいい家に住むと、</span><span class="w">家族の笑顔が増える。</span></h2>
+    <p class="lead">ストレスが和らぐと、家族の笑顔が増えて、楽しい住まいに変わります。天然木ならではの温もりや質感を、毎日の暮らしの中に。</p>
+    <div class="cm">
+      <div data-rv><span class="n">i.</span><h3>建築士事務所として、自社で設計・施工監理</h3><p>図面作成から確認申請、補助金の申請、増改築証明書の発行まで。設計から施工まで一貫して行います。</p></div>
+      <div data-rv><span class="n">ii.</span><h3>無垢材を扱える、自社の大工職人</h3><p>無垢材は、大工ならだれでも扱えるわけではありません。熟練の職人が、直接施工にこだわっています。</p></div>
+      <div data-rv><span class="n">iii.</span><h3>反りや変形の少ない、夢ハウスの無垢材</h3><p>特許取得の乾燥技術で、良質な無垢材を。自社工場の製品なので、良いものをより安くご提供できます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fl sec" id="floor" aria-labelledby="flH">
+  <div class="wrap">
+    <p class="lab">floor <span>無垢フロアで快適リフォーム</span></p>
+    <h2 class="h2" id="flH" data-split><span class="w">6帖の床を、</span><span class="w">無垢材に張り替えると。</span></h2>
+    <p class="lead">今ある床の上に、無垢フロアを重ね張りするリフォーム。木の種類を選ぶと、6帖間の料金がわかります。材料・工事費・諸経費、すべて込みの価格です。</p>
+    <div class="fl-g">
+      <ul class="sw" id="sw">
+        <li><button type="button" aria-pressed="true" data-k="0" style="--c:#d9b48a"><i></i><span><b>赤松</b><small>あかまつ</small></span><span class="p">¥188,980</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="1" style="--c:#e8cfa4"><i></i><span><b>ひのき</b><small>檜</small></span><span class="p">¥164,390</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="2" style="--c:#e2c48f"><i></i><span><b>ヒバ</b><small>青森ひば</small></span><span class="p">¥205,590</span></button></li>
+        <li><button type="button" aria-pressed="false" data-k="3" style="--c:#c9b298"><i></i><span><b>桐のうづくり</b><small>木目を浮き立たせた仕上げ</small></span><span class="p">¥157,850</span></button></li>
+      </ul>
+      <div class="room" data-rv>
+        <div class="bd">
+          <svg viewBox="0 0 360 270" role="img" aria-label="6帖間の床のイメージ" id="roomSvg">
+            <defs><pattern id="pl" width="360" height="30" patternUnits="userSpaceOnUse"><rect width="360" height="30" fill="var(--fc,#d9b48a)"/><path d="M0 29.5h360" stroke="rgba(0,0,0,.18)"/><path d="M120 0v30M300 0v30" stroke="rgba(0,0,0,.12)"/></pattern>
+            <pattern id="pl2" width="360" height="30" patternUnits="userSpaceOnUse" x="60"><rect width="360" height="30" fill="none"/><path d="M60 0v30M240 0v30" stroke="rgba(0,0,0,.12)"/></pattern></defs>
+            <rect x="0" y="0" width="360" height="270" fill="url(#pl)" id="flr"/>
+            <g opacity=".5"><rect x="0" y="30" width="360" height="30" fill="url(#pl2)"/><rect x="0" y="90" width="360" height="30" fill="url(#pl2)"/><rect x="0" y="150" width="360" height="30" fill="url(#pl2)"/><rect x="0" y="210" width="360" height="30" fill="url(#pl2)"/></g>
+            <rect x="1" y="1" width="358" height="268" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/>
+            <text x="180" y="142" text-anchor="middle" font-size="22" fill="rgba(40,30,20,.55)" font-family="serif" letter-spacing="6">6帖</text>
+          </svg>
+          <div class="pr"><p><strong id="flN">赤松の無垢フロア</strong>6帖間 重ね張りリフォーム<br>材料・工事費・諸経費すべて込み</p><span class="yen" id="flP">¥188,980<small>税込</small></span></div>
+        </div>
+        <p class="fl-n">色はイメージです。実際の木の色や木目は、所沢ショールームでご覧いただけます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cases" aria-labelledby="csH">
+  <div class="wrap">
+    <p class="lab">renovation <span>リノベーション事例</span></p>
+    <h2 class="h2" id="csH" data-split><span class="w">所沢市で手がけた、</span><span class="w">リノベーションの</span><span class="w">一部です。</span></h2>
+    <p class="lead">建材価格の高騰で、新築ではなく中古を買ってリノベーションする方が増えています。終の棲家として、1階だけで暮らせるようにするリノベーションも。</p>
+    <div class="cs">
+      <article class="case"><div class="ph" data-rv><img src="img/c1.webp" width="1195" height="896" alt="ボルダリングの壁があるリビングダイニングキッチン" loading="lazy"></div><div data-rv><span class="no">01</span><br><span class="pl">所沢市上安松</span><h3>間仕切りを変えて、広いLDKに。ボルダリングのある家</h3><ul><li>床は赤松の無垢フロア、壁は珪藻土クロス。一部の壁にボルダリング</li><li>セラミックトップのオープン対面キッチンで、全体を見渡せる明るさに</li><li>天井に隠れていた梁を磨き、補強の新しい梁と合わせて見せる</li></ul></div></article>
+      <article class="case"><div class="ph" data-rv><img src="img/c2.webp" width="1195" height="896" alt="鉄骨住宅の広いリビングダイニング" loading="lazy"></div><div data-rv><span class="no">02</span><br><span class="pl">所沢市若狭</span><h3>ハウスメーカーの鉄骨住宅を、構造はそのままに開放的に</h3><ul><li>間仕切りを撤去して、広いリビングダイニングキッチンに</li><li>床は桐のうづくりフロアを重ね張り</li><li>取れない鉄骨の柱は板で巻いて木造風に。ブレースは見せて仕上げ</li></ul></div></article>
+      <article class="case"><div class="ph" data-rv><img src="img/c3.webp" width="1195" height="896" alt="古民家調のリビング" loading="lazy"></div><div data-rv><span class="no">03</span><br><span class="pl">所沢市和ケ原</span><h3>2室と廊下をひとつに。古民家調の家</h3><ul><li>既存の太鼓梁に、ガイシ配線で電気を通す</li><li>床は赤松の無垢フロアを重ね張り</li><li>耐震補強に、ステンレスのブレース</li></ul></div></article>
+      <article class="case"><div class="ph" data-rv><img src="img/c4.webp" width="1195" height="793" alt="無垢材の壁のキッチンとダイニング" loading="lazy"></div><div data-rv><span class="no">04</span><br><span class="pl">所沢市東住吉</span><h3>キッチンを半間ずらして、リビングを広く</h3><ul><li>床と壁の一部に赤松の無垢材、ほかは珪藻土クロス</li><li>完全二世帯住宅を、暮らしの変化に合わせて改装</li><li>1階の和室にミニキッチンを増設し、2階は子ども部屋に</li></ul></div></article>
+      <article class="case"><div class="ph" data-rv><img src="img/c5.webp" width="1195" height="793" alt="造作の棚がある2階のリビング" loading="lazy"></div><div data-rv><span class="no">05</span><br><span class="pl">所沢市青葉台</span><h3>相続した家の水まわりを、2階に大移動</h3><ul><li>暗くて狭い1階の独立キッチンを、2階のLDKへ</li><li>浴室や洗面脱衣室も2階に移設</li><li>床は赤松の無垢フロア、壁は珪藻土クロス</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="mn sec" id="menu" aria-labelledby="mnH">
+  <div class="wrap">
+    <p class="lab">reform menu <span>リフォームメニュー</span></p>
+    <h2 class="h2" id="mnH" data-split><span class="w">小さな修理から、</span><span class="w">住まいまるごとまで。</span></h2>
+    <div class="mn-g" data-rv>
+      <div><h3>水まわり</h3><ul><li>キッチン</li><li>浴室・ユニットバス<small>高断熱のユニットバスで省エネに</small></li><li>トイレ<small>お掃除の楽なトイレに</small></li><li>造作洗面台</li><li>給湯器・換気扇</li></ul></div>
+      <div><h3>内装</h3><ul><li>床<small>張り替え・重ね張り</small></li><li>壁<small>クロス・板張り・塗り壁</small></li><li>天井</li><li>建具・収納<small>ドアから引き戸へ、アウトセットで</small></li><li>間仕切りの撤去・新設</li></ul></div>
+      <div><h3>窓・外装</h3><ul><li>内窓の取付け<small>断熱・防音に。補助金も使えます</small></li><li>窓・玄関ドアの交換<small>壁を壊さず1日で</small></li><li>外壁<small>サイディングの張り替え</small></li><li>屋根<small>ガルバリウム鋼板のカバー工法</small></li><li>外構<small>バルコニー・カーポートなど</small></li></ul></div>
+      <div><h3>住まい全体</h3><ul><li>全面リノベーション</li><li>中古を買ってリノベ</li><li>マンションリフォーム</li><li>老後のリフォーム・バリアフリー</li><li>耐震診断・耐震工事</li><li>増築</li></ul></div>
+    </div>
+    <div class="mn-ph">
+      <img src="img/w8.webp" width="1080" height="717" alt="木のキャビネットのキッチン" loading="lazy" data-rv>
+      <img src="img/w5.webp" width="600" height="398" alt="板張りのトイレ" loading="lazy" data-rv>
+      <img src="img/w6.webp" width="1024" height="767" alt="無垢材の壁の洗面スペース" loading="lazy" data-rv>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="subsidy" aria-labelledby="sbH">
+  <div class="wrap">
+    <p class="lab">subsidy 2026 <span>リフォーム補助金</span></p>
+    <h2 class="h2" id="sbH" data-split><span class="w">国の補助金を使って、</span><span class="w">断熱リフォームを。</span></h2>
+    <p class="lead">2026年のリフォーム補助金を受付中です。申請の手続き全般を、おまかせください。</p>
+    <div class="sb-g">
+      <div data-rv>
+        <ul class="sb-l">
+          <li><b>先進的窓リノベ2026事業</b><span>内窓の取付けや、窓の交換。幅2.6m以上の大きな掃き出し窓は「特大サイズ」として補助額がアップしました。</span></li>
+          <li><b>みらいエコ住宅2026事業</b><span>設備の改修は、2016年（平成28年）12月31日以前に建てられた、築10年以上の住宅が対象です。</span></li>
+          <li><b>所沢市スマートハウス化推進補助金</b><span>所沢市の補助金にも対応しています（小規模事業者登録）。</span></li>
+        </ul>
+        <ul class="sb-t"><li>内窓の取付け</li><li>玄関ドア</li><li>ユニットバス</li><li>給湯器</li><li>トイレ</li><li>浴室暖房乾燥機</li></ul>
+      </div>
+      <div class="yc" data-rv>
+        <h3>わが家は、どれに当てはまる？</h3>
+        <p class="d">家が建った年を選ぶと、目安がわかります。</p>
+        <div class="yc-in"><label for="ycY" style="font-size:.9rem">建てた年</label><select id="ycY"></select></div>
+        <ul class="yc-r" id="ycR">
+          <li data-k="mado"><i>1</i><div><b>先進的窓リノベ2026</b><span>窓の断熱リフォームは、築年数にかかわらずご相談ください。</span></div></li>
+          <li data-k="eco"><i>2</i><div><b>みらいエコ住宅2026（設備改修）</b><span></span></div></li>
+          <li data-k="tai"><i>3</i><div><b>耐震診断</b><span></span></div></li>
+        </ul>
+        <p class="note">あくまで目安です。対象になる工事や金額は、お住まいの状況によって変わります。くわしくはお問い合わせください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sr sec grain" id="showroom" aria-labelledby="srH">
+  <div class="wrap">
+    <p class="lab">showroom <span>天然木の所沢ショールーム</span></p>
+    <h2 class="h2" id="srH" data-split><span class="w">見て、触れて、</span><span class="w">素足で確かめてください。</span></h2>
+    <p class="lead">事務所の1階にショールームを併設しています。無垢材の床や壁、天井、建具、家具。スリッパはご用意していませんので、よろしければ素足で木の温かさを。</p>
+    <div class="sr-g">
+      <div class="sr-ph" data-rv>
+        <img src="img/sr4.webp" width="550" height="412" alt="無垢材のテーブルと造作の棚があるショールーム" loading="lazy">
+        <img src="img/sr3.webp" width="550" height="412" alt="格子の天井があるショールーム" loading="lazy">
+        <img src="img/w4.webp" width="600" height="398" alt="無垢の床板" loading="lazy">
+      </div>
+      <div data-rv>
+        <ul class="ex">
+          <li><b>冷凍実験</b><span>冷凍庫に入れた無垢材と新建材を、素手で触り比べ。みなさん、びっくりされます。</span></li>
+          <li><b>醤油の実験</b><span>色付けしていない無垢の床。食べこぼしのシミが気になる方に。</span></li>
+          <li><b>17年後の無垢材</b><span>年月で変わる色合いを、並べて見られます。</span></li>
+          <li><b>珪藻土壁紙</b><span>夢ハウスオリジナルの、色合いや触り心地。夏は調湿性も体感できます。</span></li>
+          <li><b>桐のスツール</b><span>オリジナル家具に座って、持ち上げてみてください。軽いんです。</span></li>
+        </ul>
+        <p class="sr-h"><span>ショールーム <b>10:00 - 18:00</b></span><span>水曜定休・日祝も営業</span></p>
+        <a class="btn" href="tel:0429298400">電話で来場予約 04-2929-8400</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="company" aria-labelledby="coH">
+  <div class="wrap">
+    <p class="lab">company <span>会社案内・アクセス</span></p>
+    <h2 class="h2" id="coH" data-split><span class="w">狭山ヶ丘駅の東口から、</span><span class="w">北へ約10分。</span></h2>
+    <div class="co-g">
+      <div data-rv>
+        <dl class="info">
+          <dt>社名</dt><dd>夢ハウスBP 彩建コーポレーション<small>株式会社 彩建コーポレーション</small></dd>
+          <dt>代表者</dt><dd>代表取締役社長 町田 茂雄<br>代表取締役専務 萩原 悟</dd>
+          <dt>所在地</dt><dd>〒359-1106 埼玉県所沢市東狭山ケ丘1-68-6</dd>
+          <dt>創業・設立</dt><dd>創業 昭和62年／設立 2000年6月</dd>
+          <dt>営業時間</dt><dd>電話受付 9:00〜19:00<br>ショールーム 10:00〜18:00<small>水曜定休・日曜祝日も営業</small></dd>
+          <dt>対応エリア</dt><dd>所沢市・入間市・狭山市、その他近郊</dd>
+          <dt>加盟など</dt><dd>綿半グループ 夢ハウスパートナー／LIXILリフォームネット会員／タカラスタンダード パートナーショップ／日本木造住宅耐震補強事業者協同組合 組合員</dd>
+          <dt>資格</dt><dd>二級建築士・宅建士・一般耐震技術認定など</dd>
+        </dl>
+        <div class="tels">
+          <a href="tel:0429298400"><span>お電話</span><b>04-2929-8400</b></a>
+          <a href="tel:0120504319"><span>フリーダイヤル</span><b>0120-504-319</b></a>
+        </div>
+        <span class="open" id="open"><i></i><span>電話受付 9:00〜19:00</span></span>
+      </div>
+      <div data-rv>
+        <div class="gmap" id="gmap" data-src="https://maps.google.com/maps?q=%E6%89%80%E6%B2%A2%E5%B8%82%E6%9D%B1%E7%8B%AD%E5%B1%B1%E3%82%B1%E4%B8%981-68-6&z=16&output=embed"></div>
+        <div class="co-acc">
+          <p><b>電車で</b>　西武池袋線「狭山ヶ丘駅」東口を出て、正面の通りを北へ約10分。</p>
+          <p><b>お車で</b>　圏央道 入間・狭山インターチェンジから7km。ショールーム横に駐車場4台分。向かいのコインパーキングをご利用の際は、お帰りに無料券をお渡しします。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div><b>彩建コーポレーション</b><p>埼玉県所沢市東狭山ケ丘1-68-6　<span class="w">TEL 04-2929-8400</span></p></div>
+    <p>水曜定休・日祝も営業</p>
+    <p class="dis">このページは、夢ハウスBP 彩建コーポレーションの公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。会社とは関係のない第三者が作りました。料金・補助金の内容は変わっている場合があります。くわしくはお電話でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var hd = $("#hd"), lenis = null;
+
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 60); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.2});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 350 : 0);
+    });
+  });
+
+  /* letters */
+  $$("[data-split]").forEach(function(h){
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", h.textContent);
+  });
+
+  /* floor chooser */
+  (function(){
+    var W = [["赤松の無垢フロア", 188980, "#d9b48a"], ["ひのきの無垢フロア", 164390, "#e8cfa4"], ["ヒバの無垢フロア", 205590, "#e2c48f"], ["桐のうづくりフロア", 157850, "#c9b298"]];
+    var bs = $$("#sw button"), nEl = $("#flN"), pEl = $("#flP"), svg = $("#roomSvg"), cur = 188980;
+    function fmt(n){ return "¥" + Math.round(n).toLocaleString("en-US"); }
+    bs.forEach(function(b){ b.addEventListener("click", function(){
+      var w = W[+b.getAttribute("data-k")];
+      bs.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      nEl.textContent = w[0];
+      if (G && !reduce){
+        var o = {v: cur}; G.to(o, {v: w[1], duration: .6, ease: "power2.out", onUpdate: function(){ pEl.firstChild.textContent = fmt(o.v); }});
+        G.fromTo("#flr", {opacity: .2}, {opacity: 1, duration: .6});
+        G.fromTo(svg, {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: .8, ease: "power3.inOut"});
+      } else pEl.firstChild.textContent = fmt(w[1]);
+      svg.style.setProperty("--fc", w[2]);
+      cur = w[1];
+    }); });
+  })();
+
+  /* build-year checker */
+  (function(){
+    var s = $("#ycY"), now = 2026, html = "";
+    for (var y = now; y >= 1960; y--) html += '<option value="' + y + '"' + (y === 1995 ? " selected" : "") + ">" + y + "年" + (y === 2016 ? "（平成28年）" : y === 2000 ? "（平成12年）" : "") + "</option>";
+    s.innerHTML = html;
+    function upd(){
+      var y = +s.value, eco = $('#ycR [data-k="eco"]'), tai = $('#ycR [data-k="tai"]'), mado = $('#ycR [data-k="mado"]');
+      mado.classList.add("ok");
+      var e = y <= 2016; eco.classList.toggle("ok", e); $("span", eco).textContent = e ? "2016年12月31日以前に建てた家なら、設備の改修で対象になります。" : "設備の改修は、2016年12月31日以前に建てた家が対象です。";
+      var t = y <= 2000; tai.classList.toggle("ok", t); $("span", tai).textContent = t ? "2000年5月以前に建てた木造住宅は、耐震診断をおすすめしています（2000年は月によります）。" : "2000年6月以降の建物は、現行の基準で建てられています。気になる点はご相談ください。";
+      $$("#ycR li").forEach(function(li, i){ $("i", li).textContent = li.classList.contains("ok") ? "✓" : String(i + 1); });
+      if (G && !reduce) G.fromTo($$("#ycR li"), {opacity: .3, x: -8}, {opacity: 1, x: 0, duration: .4, stagger: .06});
+    }
+    s.addEventListener("change", upd); upd();
+  })();
+
+  /* open now? phone 9-19, closed Wednesdays */
+  (function(){ var d = new Date(), w = d.getDay(), m = d.getHours() * 60 + d.getMinutes(), on = w !== 3 && m >= 540 && m < 1140, o = $("#open"); o.classList.toggle("off", !on); $("span", o).textContent = on ? "ただいま電話受付中です（19:00まで）" : (w === 3 ? "本日は定休日です（水曜日）" : "受付時間外です（電話 9:00〜19:00）"); })();
+
+  /* one-way motion */
+  var items = [];
+  function oneWay(el, tl, line){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    hd.classList.toggle("sc", scrollY > 30);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    $$("[data-split]").forEach(function(h){
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), {opacity: 0, x: -10}, {opacity: 1, x: 0, duration: .9, ease: "power2.out", stagger: .045}), .9);
+    });
+    $$("[data-rv]").forEach(function(el){
+      var isPh = el.classList.contains("ph");
+      oneWay(el, isPh ? G.timeline().fromTo(el, {clipPath: "inset(0 100% 0 0)", opacity: 1}, {clipPath: "inset(0 0% 0 0)", opacity: 1, duration: 1.3, ease: "power3.inOut"}).fromTo(el.firstElementChild, {scale: 1.15}, {scale: 1, duration: 1.6, ease: "power3.out"}, 0)
+        : G.timeline().fromTo(el, {opacity: 0, y: 34 * KY}, {opacity: 1, y: 0, duration: 1.1, ease: "power3.out"}), .88);
+    });
+    [".cm", ".mn-ph"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var n = [].indexOf.call(box.children, it.el); it.tl.delay(n * (MOB ? .06 : .14)); } });
+    });
+    // years count up
+    var yn = $("#yrsN"); G.from({v: 0}, {v: 0, duration: 0}); var o = {v: 0}; G.to(o, {v: 26, duration: 2, ease: "power2.out", delay: .4, onUpdate: function(){ yn.textContent = Math.round(o.v); }});
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+  }
+
+  /* map loads only when near */
+  var gm = $("#gmap"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "彩建コーポレーションの地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = gm.getAttribute("data-src"); gm.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(gm); } else loadMap();
+
+  /* hero: each photo wipes in sideways over the last */
+  (function(){
+    var fs = $$("#hv figure"), bars = $$("#hvN b"), i = 0, HOLD = 5;
+    fs.forEach(function(f){ var im = $("img", f); im.loading = "eager"; });
+    if (!G || reduce){ G && G.set(bars[0], {scaleX: 1}); return; }
+    function prog(){ bars.forEach(function(b, k){ G.set(b, {scaleX: k < i ? 1 : 0}); }); G.fromTo(bars[i], {scaleX: 0}, {scaleX: 1, duration: HOLD, ease: "none"}); }
+    function next(){
+      var prev = fs[i]; i = (i + 1) % fs.length; var f = fs[i];
+      fs.forEach(function(x){ x.style.zIndex = x === f ? 2 : x === prev ? 1 : 0; });
+      G.fromTo(f, {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 1.4, ease: "power3.inOut", onStart: function(){ f.classList.add("on"); }, onComplete: function(){ fs.forEach(function(x){ if (x !== f) x.classList.remove("on"); }); }});
+      G.fromTo($("img", f), {scale: 1.12, xPercent: 4}, {scale: 1, xPercent: 0, duration: 2.2, ease: "power3.out"});
+      prog(); G.delayedCall(HOLD, next);
+    }
+    prog(); G.delayedCall(HOLD, next);
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
